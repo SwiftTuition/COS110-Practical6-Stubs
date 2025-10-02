@@ -1,0 +1,28 @@
+{
+  "name": "COS 110 Practical 6 - C++ Development",
+  "image": "mcr.microsoft.com/devcontainers/cpp:ubuntu",
+
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "lts"
+    }
+  },
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.cpptools",
+        "ms-vscode.cpptools-extension-pack"
+      ],
+      "settings": {
+        "C_Cpp.default.cppStandard": "c++98",
+        "C_Cpp.default.compilerPath": "/usr/bin/g++",
+        "editor.formatOnSave": false
+      }
+    }
+  },
+
+  "postCreateCommand": "echo '✅ Development environment ready! The stubs will compile but need implementation. Start with: g++ -Wall *.cpp -o main'",
+
+  "remoteUser": "vscode"
+}
